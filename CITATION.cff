@@ -1,0 +1,15 @@
+
+cff-version: 1.2.0
+message: "If you use these analysis scripts, please cite this repository and the associated manuscript."
+title: "Analysis scripts for single-cell RNA sequencing in spinal cord injury"
+type: software
+authors:
+  - family-names: "Zhao"
+    given-names: "Shangkun"
+repository-code: "https://github.com/SKZhao-edu/Analysis"
+keywords:
+  - Spinal cord injury
+  - Single-cell RNA sequencing
+  - Lipid accumulation
+  - Microglia
+  - Macrophages
