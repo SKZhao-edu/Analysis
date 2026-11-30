@@ -1,0 +1,1 @@
+cellphonedb method statistical_analysis cellsummary.txt counts.txt --threads=8 --iterations=1000 --threshold=0.1 --result-precision=3 --output-path=result/
